@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>KHUSI | Official</title>
+    
+    <script>
+    !function(f,b,e,v,n,t,s)
+    {if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+    n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+    if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+    n.queue=[];t=b.createElement(e);t.async=!0;
+    t.src=v;s=b.getElementsByTagName(e)[0];
+    s.parentNode.insertBefore(t,s)}(window, document,'script',
+    'https://connect.facebook.net/en_US/fbevents.js');
+    fbq('init', '25942551662049303'); 
+    fbq('track', 'PageView');
+    </script>
+    <noscript><img height="1" width="1" style="display:none"
+    src="https://www.facebook.com/tr?id=25942551662049303&ev=PageView&noscript=1"
+    /></noscript>
+    <style>
+        body {
+            margin: 0;
+            background: radial-gradient(circle at center, #1a1a1a 0%, #000 100%);
+            color: white;
+            font-family: 'Inter', -apple-system, sans-serif;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            overflow: hidden;
+        }
+
+        .card {
+            background: rgba(255, 255, 255, 0.03);
+            width: 340px;
+            padding: 50px 25px;
+            border-radius: 40px;
+            text-align: center;
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            backdrop-filter: blur(20px);
+            box-shadow: 0 40px 100px rgba(0, 0, 0, 0.8);
+        }
+
+        .profile-img {
+            width: 140px;
+            height: 140px;
+            border-radius: 50%;
+            object-fit: cover;
+            border: 2px solid rgba(255, 255, 255, 0.2);
+            padding: 5px;
+            background: linear-gradient(45deg, #fff, #444);
+            margin-bottom: 25px;
+        }
+
+        h1 {
+            font-size: 32px;
+            text-transform: uppercase;
+            margin: 0;
+            font-weight: 900;
+            letter-spacing: 4px;
+            background: linear-gradient(to bottom, #fff 40%, #888 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        .tagline {
+            color: #00ffcc;
+            font-size: 12px;
+            font-weight: 800;
+            letter-spacing: 4px;
+            margin-bottom: 40px;
+            text-transform: uppercase;
+        }
+
+        .cta-button {
+            position: relative;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 22px;
+            font-size: 22px;
+            font-weight: 900;
+            color: #000;
+            text-decoration: none;
+            background: #ffffff;
+            border-radius: 20px;
+            text-transform: uppercase;
+            overflow: hidden;
+            transition: all 0.3s ease;
+            box-shadow: 0 0 30px rgba(255, 255, 255, 0.2);
+            animation: pulse 2s infinite;
+        }
+
+        .cta-button::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: -100%;
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(
+                120deg, 
+                transparent, 
+                rgba(255, 255, 255, 0.8), 
+                transparent
+            );
+            animation: diamond-shine 2s infinite;
+        }
+
+        @keyframes diamond-shine {
+            0% { left: -100%; }
+            50% { left: 100%; }
+            100% { left: 100%; }
+        }
+
+        @keyframes pulse {
+            0% { transform: scale(1); }
+            50% { transform: scale(1.04); }
+            100% { transform: scale(1); }
+        }
+
+        .members {
+            margin-top: 30px;
+            font-size: 13px;
+            color: rgba(255, 255, 255, 0.5);
+            letter-spacing: 1px;
+        }
+
+        .ajs-footer {
+            margin-top: 30px;
+            font-size: 10px;
+            color: #444;
+            text-decoration: none;
+            letter-spacing: 2px;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="card">
+        <img src="https://i.ibb.co/pvmvBQ99/image.jpg" alt="KHUSI" class="profile-img">
+
+        <h1>KHUSI</h1>
+        <div class="tagline">Official Channel</div>
+
+        <a href="https://t.me/+QxqhrUOHBK1mZDNl" class="cta-button" id="pixelSub">
+            💎 JOIN NOW 💎
+        </a>
+
+        <div class="members">Trusted by 50K+ Community</div>
+        <a href="https://t.me/+LlCfsKTU90s1YWI1" class="ajs-footer">ads by aj</a>
+    </div>
+
+    <script>
+        document.getElementById('pixelSub').addEventListener('click', function() {
+            fbq('track', 'Subscribe');
+        });
+    </script>
+
+</body>
+</html>
